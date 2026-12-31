@@ -2,7 +2,7 @@
 **P**robabilistic **Li**DAR **N**eRF **K**odebase
 
 > **Note on Branches & Reproducibility**  
-> The `main` branch contains the **bug-fixed, GPU-optimized PyTorch (v2) reimplementation** of PLiNK that faithfully matches the mathematical formulation in the [PLiNK paper]([https://arxiv.org/abs/2411.01725](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10947591)).  
+> The `main` branch contains the **bug-fixed, GPU-optimized PyTorch (v2) reimplementation** of PLiNK that faithfully matches the mathematical formulation in the [PLiNK paper]([https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10947591]).  
 > For exact reproducibility of the original 2024 TensorFlow codebase and environment, the original implementation is preserved untouched on the frozen [`v1.0-paper`](https://github.com/mcdermatt/PLINK/tree/v1.0-paper) branch.
 
 ---
